@@ -1,8 +1,8 @@
-# Data Analytics & AI Pipelines
+# Data Analytics - AI Pipelines
 
-**Connor Reynolds** · Intelligence Analysis, Applied Computing minor · James Madison University
+**Connor** · Intelligence Analysis, Applied Computing minor · James Madison University
 
-Projects from **IA 340: Data Analytics**. They cover cloud data pipelines: pulling data from APIs and AWS S3, storing it in SQL and NoSQL databases, cleaning it with pandas, and using large language models to analyze and query text at scale.
+Projects from **IA 340: Data Analytics**. Cloud data pipelines: pulling data from APIs and AWS S3, storing it in SQL and NoSQL databases, cleaning it with pandas, and using large language models to analyze and query text at scale.
 
 `Python` `pandas` `AWS S3` `AWS Secrets Manager` `PostgreSQL` `MongoDB Atlas` `OpenAI API` `RAG` `seaborn`
 
