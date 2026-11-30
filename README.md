@@ -28,9 +28,3 @@ Projects from **IA 340: Data Analytics**. Cloud data pipelines: pulling data fro
 - **The 2024 "drop" isn't real.** LAPD switched to a new NIBRS-based records system in March 2024 and stopped updating this dataset, so the decline is a reporting artifact.
 
 → [Full notebook](la-crime-trends/la_crime_trends.ipynb)
-
----
-
-## Notes
-- **Security:** No credentials are stored in this repo. All API keys and database connection strings are loaded at runtime from AWS Secrets Manager.
-- **Attribution:** The LLM, Census and COVID notebooks follow IA 340 course tutorials (Twitter/RAG material adapted from [LBSocial](https://www.lbsocial.net)). The LA crime analysis is my own independent project.
