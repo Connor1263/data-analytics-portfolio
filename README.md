@@ -28,3 +28,4 @@ Projects from **IA 340: Data Analytics**. Cloud data pipelines: pulling data fro
 - **The 2024 "drop" isn't real.** LAPD switched to a new NIBRS-based records system in March 2024 and stopped updating this dataset, so the decline is a reporting artifact.
 
 → [Full notebook](la-crime-trends/la_crime_trends.ipynb)
+Security: No credentials are stored in this repo. All keys load at runtime from AWS Secrets Manager.
